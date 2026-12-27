@@ -12,6 +12,62 @@
 
 **A fictional vehicle.** A Chinese heavy tank of my own design. The tank, its gun, ammunition, reactive armour, active protection and camouflage are purely fictional. The figures are game settings and do not describe any real equipment.
 
+> [!WARNING]
+> **⚠️ 玩此车的注意了 ⚠️**
+>
+> 此车能量巨大，此车动能巨大，此车坚挺无比、所向披靡<br>纯yy出生车，现实中查无此车，AI均不会用，只认你一个主人
+>
+> **此车成分：**
+>
+> 82吨，155毫米炮，6秒一发，弹带四种，俯角给足<br>炮塔里没有人，别找了，真没有人
+>
+> **我还发现：**
+>
+> 用户在使用过程中会变得越来越喜欢按W键，而且反应比正常玩中系慢了半拍<br>继续使用，还会陆续出现以下症状：
+>
+> - 看见拐角不再停车，直接拐
+> - S键开始落灰
+> - 被打中以后，第一反应是“谁在敲门”
+> - 开回99A，第一句话是“我装甲呢”
+> - 看见俯角不够的中系，会露出怜悯的表情
+>
+> **使用须知：**
+>
+> - 本车不治菜，只能让你菜得久一点
+> - 不建议连开三局以上，回去开别的车会有戒断反应
+> - 队友问“这什么车”，请如实回答：yy的
+> - 攻顶弹和主动防护作者还没逐项试过，不对劲请喊我
+>
+> 若在使用过程中你的实战经验丢失、走位退化、S键失灵，作者概不负责<br>打得好是你的技术，打得不好也是你的技术，车没有问题<br>一经下载，视为同意
+
+> [!WARNING]
+> **⚠️ ATTENTION, ANYONE DRIVING THIS TANK ⚠️**
+>
+> This tank has tremendous energy. This tank has tremendous KINETIC energy.<br>This tank is rock hard and crushes everything before it.<br>A filthy machine born of pure fantasy. It does not exist, the bots can't use it, and it answers only to you.
+>
+> **Ingredients:**
+>
+> 82 tonnes, a 155 mm gun, one shot every 6 seconds, four kinds of ammo, plenty of gun depression.<br>There is nobody in the turret. Stop looking. There is really nobody in there.
+>
+> **I have also observed:**
+>
+> Users grow steadily fonder of the W key, and react half a beat slower than a normal China main.<br>With continued use, the following symptoms appear:
+>
+> - Corners are no longer peeked. They are simply driven through.
+> - The S key begins to gather dust.
+> - On being hit, the first thought is "Who's knocking?"
+> - Back in a ZTZ99A, the first words are "Where did my armour go?"
+> - Chinese tanks with poor gun depression are met with a look of pity.
+>
+> **Directions:**
+>
+> - This tank does not cure being bad. It only lets you be bad for longer.
+> - No more than three battles in a row. Withdrawal symptoms may occur in other vehicles.
+> - If a teammate asks what tank this is, answer honestly: I made it up.
+> - The author hasn't fully tested the top-attack missile and the APS. If something feels off, shout.
+>
+> If your combat experience goes missing, your positioning degrades, or your S key stops working, the author accepts no responsibility.<br>If you win, that was your skill. If you lose, that was also your skill. The tank is fine.<br>Downloading counts as consent.
+
 ## 数据 | Figures
 
 | 项目 Item | 数据 Figures |
